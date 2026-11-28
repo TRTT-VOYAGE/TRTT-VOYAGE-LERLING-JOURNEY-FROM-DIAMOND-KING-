@@ -55,6 +55,7 @@ Read [Team & Project Origin](TEAM-AND-ORIGIN.md).
 - [Product Overview](PRODUCT-OVERVIEW.md)
 - [Project Rules](PROJECT-RULES.md)
 - [Master Franchise Vision](MASTER-FRANCHISE-VISION.md)
+- [SaaS Architecture Blueprint](MASTER-FRANCHISE-ARCHITECTURE.md)
 - [SaaS Roadmap](SAAS-ROADMAP.md)
 - [Collaboration Record](COLLABORATION-RECORD.md)
 - [Journal Rules](JOURNAL-RULES.md)

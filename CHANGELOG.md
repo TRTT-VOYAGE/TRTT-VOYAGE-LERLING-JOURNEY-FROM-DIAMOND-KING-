@@ -20,3 +20,10 @@
 - Linked the guide from README and homepage.
 - Improved mobile navigation close behavior, Escape handling, focus return, and desktop resize reset.
 - No backend, account system, tracking, paid content, or production SaaS claim added.
+
+
+## 2026-11-28 — Master Franchise SaaS architecture blueprint
+- Added a proposed architecture for the Learning, Idea, and SaaS universes, including tenant boundaries, roles, domain records, AI collaboration controls, security requirements, API boundaries, and delivery gates.
+- Defined the franchise/partner layer as a future capability requiring legal and commercial validation.
+- Recommended a single-user, evidence-linked MVP before multi-tenant, billing, or franchise features.
+- This is a proposed blueprint only; no backend, database, authentication, billing, production service, or franchise operation is claimed.
