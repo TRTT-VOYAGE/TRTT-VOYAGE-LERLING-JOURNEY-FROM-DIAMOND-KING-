@@ -27,3 +27,10 @@
 - Defined the franchise/partner layer as a future capability requiring legal and commercial validation.
 - Recommended a single-user, evidence-linked MVP before multi-tenant, billing, or franchise features.
 - This is a proposed blueprint only; no backend, database, authentication, billing, production service, or franchise operation is claimed.
+
+## 2026-12-01 — Google reflection and GitHub-first direction
+- Added a curated chapter based on the owner-provided Google AI Mode conversation.
+- Recorded the owner's decision to centre development and evidence on GitHub, keep DR-DK Sovereign AI OS private, and use the blog only as a limited public-facing surface for Thinking Room.
+- Summarized platform and affiliate-program setbacks as the owner's account, without asserting unverified motives or third-party claims.
+- Recorded possible SaaS directions as concepts, not completed or commercially validated products.
+- Preserved privacy by excluding raw conversation dumps, credentials, private messages, and unsupported Google AI claims.
