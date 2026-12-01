@@ -114,3 +114,8 @@ This Learning Journey is one module in the DR-TRTT-OPS-001 ecosystem coordinated
 
 
 The connected [Amazon Picks hub](https://github.com/TRTT-VOYAGE/AMAZON) owns its separate six-item approved product catalog; see the [four-repository bridge guide](docs/DIAMOND-KING-BRIDGE-001.md).
+
+
+## Validate the problem before building
+
+Use the [Problem Validation Starter](PROBLEM-VALIDATION-STARTER.md) to test the project hypotheses through voluntary, non-sensitive discovery interviews. It is a proposed method only; no external interviews or validation are claimed.
