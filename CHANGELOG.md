@@ -34,3 +34,9 @@
 - Summarized platform and affiliate-program setbacks as the owner's account, without asserting unverified motives or third-party claims.
 - Recorded possible SaaS directions as concepts, not completed or commercially validated products.
 - Preserved privacy by excluding raw conversation dumps, credentials, private messages, and unsupported Google AI claims.
+
+
+## 2026-12-01 — Problem validation starter
+- Added a structured, privacy-conscious discovery guide for the Human–AI Project Journal concept.
+- Added interview prompts, an anonymized evidence template, synthesis rules and a clear stage gate before MVP specification.
+- Recorded that interviews and external validation have not yet been completed; no demand, customers or market findings are claimed.
