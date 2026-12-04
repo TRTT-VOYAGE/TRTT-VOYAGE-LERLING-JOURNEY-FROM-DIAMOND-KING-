@@ -30,6 +30,16 @@ It is not the central governance system, not the owner-control desk, and not a l
 | TRTT Free Tools | Separate collection of public utility tools |
 | Founder profile | Evidence-based professional identity and portfolio |
 
+## Shared OS-AI and cross-platform standard
+
+This learning repository follows the evidence and governance model coordinated by **DR-DK SOVEREIGN AI OS 👑💎**. It records learning and project history; it does not claim that every referenced product or integration is live.
+
+- Use scoped feature branches and PRs; preserve source attribution and repository boundaries.
+- GitHub remains the reviewed source history. GitLab is a planned secondary backup and is active only after private visibility, commit parity and repeatable synchronization are verified.
+- Cloudflare routing and Vercel deployments are project-specific; a successful preview is not production evidence.
+- News and blog examples must be dated and source-checked. Blogger theme changes require backup, staging and production approval.
+- Record PASS / FAIL / NOT TESTED / NOT VERIFIED / BLOCKED accurately.
+
 ## Evidence and learning standards
 
 - Clearly label tutorials, prototypes, examples, experiments and verified outcomes.
