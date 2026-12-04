@@ -17,6 +17,12 @@ The answer is being explored here as both a public learning journey and the prod
 > **TRTT VOYAGE 🚢 · Diamond King 👑 | Abu Taher**  
 > **ONE TEAM. ONE VISION. ONE JOURNEY.**
 
+## Wiki — project knowledge index
+
+- [Wiki Home](wiki/Home.md)
+- [Governance and role](wiki/Learning-Paths.md)
+- [Repository map / public links](wiki/Project-Milestones.md)
+
 ## Role in the TRTT Voyage ecosystem
 
 This repository is the **public Learning Journey and project-documentation space** for the TRTT Voyage / DR-DK ecosystem. Its purpose is to explain the human–AI collaboration, preserve curated learning records, publish reusable learning paths, and document the proposed project-memory product direction.
