@@ -8,6 +8,41 @@ The answer is being explored here as both a public learning journey and the prod
 
 > **ONE TEAM. ONE VISION. ONE JOURNEY.**
 
+> 🦅🔥 **#TRTT VOYAGE 🔥🦅**  
+> **RISE FROM ASHES | Founder**  
+> **DR-DK SOVEREIGN AI OS 👑💎**  
+> **We are not a user. We are the OS!**  
+> **TRTT VOYAGE 🚢 · Diamond King 👑 | Abu Taher**  
+> **ONE TEAM. ONE VISION. ONE JOURNEY.**
+
+## Role in the TRTT Voyage ecosystem
+
+This repository is the **public Learning Journey and project-documentation space** for the TRTT Voyage / DR-DK ecosystem. Its purpose is to explain the human–AI collaboration, preserve curated learning records, publish reusable learning paths, and document the proposed project-memory product direction.
+
+It is not the central governance system, not the owner-control desk, and not a live SaaS service.
+
+| Ecosystem component | Responsibility |
+|---|---|
+| TRTT Voyage | Public brand, website and publishing ecosystem |
+| DR-DK SOVEREIGN AI OS | Governed workflow orchestration, policies, repository registry and trigger architecture |
+| Diamond King Command Center | Independent owner control desk, operating rules and append-only project memory |
+| Learning Journey (this repository) | Public learning material, curated project history, exercises and product discovery |
+| TRTT Free Tools | Separate collection of public utility tools |
+| Founder profile | Evidence-based professional identity and portfolio |
+
+## Evidence and learning standards
+
+- Clearly label tutorials, prototypes, examples, experiments and verified outcomes.
+- Do not present a design prototype or roadmap as a deployed product.
+- Do not claim automatic ChatGPT conversation synchronization or access to private chats.
+- Respect privacy, consent, copyright, source licences and required attribution.
+- Keep the human Owner's decisions distinct from AI-generated suggestions.
+- Correct inaccurate records openly while preserving relevant project history.
+
+This repository's public learning resources may be useful independently of the future SaaS concept. Access to learning materials does not imply a paid service, customer relationship, commercial readiness or production support.
+
+---
+
 ## Project identity
 
 - **Founder / human project owner:** Abu Taher — known in this project as **Diamond Raja**.
@@ -16,7 +51,7 @@ The answer is being explored here as both a public learning journey and the prod
 - **Working product direction:** a SaaS workspace for structured human–AI project memory, decision records, evidence, and learning journals. Product name and scope remain subject to validation.
 - **Origin ecosystem:** TRTT Voyage.
 - **Website:** https://trttvoyage.com
-- **Command Center:** [Diamond King Command Center](https://github.com/TRTT-VOYAGE/trttvoyage-diamond-king-chatgpt-6)
+- **Independent Command Center:** [Diamond King Command Center](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-)
 
 ## Why it was created
 
@@ -110,7 +145,7 @@ New here? Follow the practical [Start Here learning path](START-HERE.md): Learn 
 
 ## Diamond King connected project bridge
 
-This Learning Journey is one module in the DR-TRTT-OPS-001 ecosystem coordinated by [Diamond King Command Center](https://github.com/TRTT-VOYAGE/trttvoyage-diamond-king-chatgpt-6). The connected [TRTT Voyage Travelpayout hub](https://github.com/TRTT-VOYAGE/Travelpayout) owns its separate travel partner catalog. See [the bridge guide](docs/DIAMOND-KING-BRIDGE-001.md) for repository roles, shared record fields and synchronization limits.
+This Learning Journey is a public documentation and learning repository in the DR-TRTT-OPS-001 ecosystem. The independent [Diamond King Command Center](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-) maintains owner-facing coordination and project memory; DR-DK SOVEREIGN AI OS provides the separate governed workflow architecture. The connected [TRTT Voyage Travelpayout hub](https://github.com/TRTT-VOYAGE/Travelpayout) owns its separate travel partner catalog. See [the bridge guide](docs/DIAMOND-KING-BRIDGE-001.md) for repository roles, shared record fields and synchronization limits.
 
 
 The connected [Amazon Picks hub](https://github.com/TRTT-VOYAGE/AMAZON) owns its separate six-item approved product catalog; see the [four-repository bridge guide](docs/DIAMOND-KING-BRIDGE-001.md).
