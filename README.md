@@ -154,3 +154,22 @@ The connected [Amazon Picks hub](https://github.com/TRTT-VOYAGE/AMAZON) owns its
 ## Validate the problem before building
 
 Use the [Problem Validation Starter](PROBLEM-VALIDATION-STARTER.md) to test the project hypotheses through voluntary, non-sensitive discovery interviews. It is a proposed method only; no external interviews or validation are claimed.
+
+---
+
+## How to use this learning repository
+
+Use the material as a learning and project-history resource:
+- Start with the project overview and follow the topic or milestone relevant to your question.
+- Treat examples as educational until you check dependencies, versions, security implications and compatibility.
+- Reproduce a result in a safe test environment before relying on it in production.
+- Follow upstream documentation and licences for third-party tools and examples.
+- Report broken links, outdated instructions or unclear claims with the affected page and a reproducible description.
+
+## Learning note standard
+
+A useful learning entry should include its date, question or problem, prerequisites, source references, steps taken, observed result, limitations and next experiment. Separate **what the source says**, **what was personally tested**, and **what remains an assumption**. Do not present an AI-generated explanation or copied example as independently verified fact.
+
+## Project status and contribution
+
+This repository documents learning and the journey of building. It is not, by itself, a live SaaS service, always-connected chat memory or proof that a prototype has been deployed. Contributions should improve clarity, reproducibility, attribution, accessibility or factual accuracy. Use a focused branch and PR, describe checks performed, and wait for owner approval before merging.
