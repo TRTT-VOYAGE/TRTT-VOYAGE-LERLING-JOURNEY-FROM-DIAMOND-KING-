@@ -1,5 +1,7 @@
 # Diamond Raja & Diamond King — Human–AI Project Journal
 
+![HTML5](https://img.shields.io/badge/HTML5-implemented-E34F26?logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/Python-implemented-3776AB?logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-implemented-F7DF1E?logo=javascript&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-implemented-1572B6?logo=css3&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-roadmap-3178C6?logo=typescript&logoColor=white)
+
 **A human–AI collaboration project with a SaaS product direction.**
 
 This repository began with a real working question: how can a person and an AI assistant preserve project context, decisions, lessons, evidence, and progress in a structured way—without exposing private conversations or losing important history?
