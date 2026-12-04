@@ -183,3 +183,28 @@ A useful learning entry should include its date, question or problem, prerequisi
 ## Project status and contribution
 
 This repository documents learning and the journey of building. It is not, by itself, a live SaaS service, always-connected chat memory or proof that a prototype has been deployed. Contributions should improve clarity, reproducibility, attribution, accessibility or factual accuracy. Use a focused branch and PR, describe checks performed, and wait for owner approval before merging.
+
+## About this repository
+
+This is the public learning journal for Abu Taher and the Diamond King AI collaboration. It documents lessons, product discovery, project decisions and evidence-based progress. It is not the central OS-AI control plane and does not claim that the proposed SaaS is already live.
+
+## Forkable, multi-repository architecture
+
+**One governed repository can coordinate a fleet of repositories.** The long-term DR-DK architecture targets up to 1,000 registered repositories through reusable workflows, repository-specific permissions, policy gates, tests and audit records. This is a roadmap target—not a verified one-click capability. A fork alone grants no cross-repository access. Each repository must be registered, authorized and tested independently.
+
+See [FORKING.md](FORKING.md) for the safe onboarding model.
+
+## Resources
+
+- [README](README.md)
+- [Code of Conduct](CODE_OF_CONDUCT.md)
+- [Contributing](CONTRIBUTING.md)
+- [Security Policy](SECURITY.md)
+- [Support](SUPPORT.md)
+- [License](LICENSE)
+- [Project Overview](PRODUCT-OVERVIEW.md)
+- [Learning Start](START-HERE.md)
+
+## Language and implementation policy
+
+Use Markdown for learning materials and documentation, JavaScript/TypeScript for interactive learning experiences, Python for useful validation or data tools, and CSS for presentation. Do not add code just to manipulate GitHub language statistics. Keep examples runnable, attributed and tested.
