@@ -24,6 +24,20 @@
 
 </div>
 
+
+<div align="center">
+
+<img src="assets/brand/trtt-learning-journey.svg" alt="TRTT LEARNING JOURNEY — original DR-DK brand artwork" width="100%" />
+
+</div>
+
+
+<div align="center">
+
+<img src="assets/brand/trtt-learning-journey.svg" alt="TRTT Learning Journey original learning path SVG" width="100%" />
+
+</div>
+
 ---
 
 # Diamond Raja & Diamond King — Human–AI Project Journal
