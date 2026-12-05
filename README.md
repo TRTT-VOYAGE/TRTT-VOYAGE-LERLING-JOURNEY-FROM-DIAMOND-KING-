@@ -238,3 +238,14 @@ Use this network index to move between verified public TRTT Voyage destinations.
 - [Vercel project URL](https://cocvghuj-trtt-news-bot.vercel.app/) — listed in the repository README; public availability not independently verified.
 
 Cloudflare public destination URL is not listed yet. Blogger, Vercel and Cloudflare live integration/deployment status is not claimed by this source navigation block.
+
+
+## Security, privacy and content rights
+
+- This repository is a public learning journal and product-discovery space, not a private conversation archive or production SaaS service.
+- Publish only curated learning notes. Remove personal data, private chat content, credentials, private repository links and sensitive screenshots before committing.
+- Distinguish original writing, sourced facts, AI-assisted drafts, experiments and verified outcomes. Attribute third-party code, media, diagrams and references.
+- Do not imply that a documented integration or prototype is live without runtime evidence.
+- The root MIT license applies only to eligible first-party material within its stated scope; it does not license personal records, TRTT trademarks, third-party content or imported assets.
+- See [Security Baseline](docs/SECURITY-BASELINE.md), [License & Provenance](docs/LICENSE-AND-PROVENANCE.md) and [Third-Party Notices](THIRD-PARTY-NOTICES.md).
+- Account-level GitHub protections, historical secret scans and runtime integrations remain NOT VERIFIED unless independently tested.
