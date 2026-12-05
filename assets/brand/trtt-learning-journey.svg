@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">TRTT LEARNING JOURNEY — TRTT Voyage</title><desc id="desc">Original DR-DK visual identity for TRTT LEARNING JOURNEY. LEARN · DOCUMENT · REFLECT · IMPROVE.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#11152D"/><stop offset="1" stop-color="#25213E"/></linearGradient><linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E98BAF"/><stop offset="1" stop-color="#67E8F9"/></linearGradient></defs>
+<rect width="1200" height="320" rx="28" fill="url(#bg)"/><circle cx="70" cy="40" r="180" fill="#E98BAF" opacity=".06"/><circle cx="1120" cy="290" r="220" fill="#67E8F9" opacity=".05"/>
+<path d="M64 70 H600" stroke="url(#line)" stroke-width="4" stroke-linecap="round"/>
+<text x="70" y="132" fill="#FFFFFF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="34" font-weight="800" letter-spacing="1">TRTT LEARNING JOURNEY</text>
+<text x="72" y="174" fill="#E98BAF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="2">LEARN · DOCUMENT · REFLECT · IMPROVE</text>
+<text x="72" y="258" fill="#FFFFFF" opacity=".72" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" letter-spacing="3">TRTT VOYAGE · DR-DK SOVEREIGN AI OS</text>
+<path d="M70 282 H570" stroke="#FFFFFF" stroke-width="1" opacity=".22"/>
+<path d="M720 220 C770 210 770 155 820 150 S890 190 930 125 S1000 85 1060 58" fill="none" stroke="#E98BAF" stroke-width="7" stroke-linecap="round"/><g fill="#11152D" stroke="#E98BAF" stroke-width="5"><circle cx="720" cy="220" r="19"/><circle cx="820" cy="150" r="19"/><circle cx="930" cy="125" r="19"/><circle cx="1060" cy="58" r="19"/></g><g fill="#FFFFFF" font-size="15" font-weight="700"><text x="700" y="265">START</text><text x="790" y="112">LEARN</text><text x="900" y="88">BUILD</text><text x="1018" y="28">SHARE</text></g>
+</svg>
