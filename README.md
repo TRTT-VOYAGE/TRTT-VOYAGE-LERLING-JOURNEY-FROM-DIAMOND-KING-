@@ -30,6 +30,21 @@
 </div>
 
 
+## Project snapshot
+
+<div align="center">
+
+**A public learning journal — not a live SaaS or automatic chat archive.**
+
+| Human ownership | AI collaboration | Evidence standard |
+|---|---|---|
+| Abu Taher · Founder / Owner | Diamond King · AI assistant | PASS · FAIL · NOT TESTED · NOT VERIFIED · BLOCKED |
+
+**Learn → Imagine → Build → Share**
+
+</div>
+
+**Start here:** [Learning path](START-HERE.md) · [Project overview](PRODUCT-OVERVIEW.md) · [SaaS roadmap](SAAS-ROADMAP.md) · [Privacy & security](PRIVACY-AND-SECURITY.md) · [Contribution guide](CONTRIBUTING.md)
 
 
 ---
@@ -318,6 +333,50 @@ The repository records reviewed learning artifacts and project milestones produc
 - Do not claim a feature, product, publishing action, backup or deployment is complete without direct verification.
 
 ---
+
+
+
+---
+
+## TRTT Voyage · Six Diamond Operating Hubs
+
+This learning journal sits inside a six-hub ecosystem. Each hub keeps its own responsibility and repository history; the gallery is a navigation and identity guide, not proof of shared deployment or automatic integration.
+
+<div align="center">
+
+### 01 · DR-DK SOVEREIGN AI OS — FACTORY
+
+<img src="assets/brand/six-hub-gallery/01-sovereign-ai-os.svg" alt="DR-DK Sovereign AI OS — Factory identity" width="100%" />
+[Open the AI-OS repository](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS)
+
+### 02 · TRTT CLIENTFLOW — PRODUCT
+
+<img src="assets/brand/six-hub-gallery/02-clientflow.svg" alt="TRTT ClientFlow — Product identity" width="100%" />
+[Open ClientFlow](https://github.com/TRTT-VOYAGE/TRTT-CLIENTFLOW)
+
+### 03 · TRTT VOYAGE PUBLISHING — EDITORIAL
+
+<img src="assets/brand/six-hub-gallery/03-publishing.svg" alt="TRTT Voyage Publishing — Editorial identity" width="100%" />
+[Open Publishing Website](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website)
+
+### 04 · BLOGGER THEME DESIGN — PRESENTATION
+
+<img src="assets/brand/six-hub-gallery/04-blogger-theme.svg" alt="Blogger Theme Design — Presentation identity" width="100%" />
+
+### 05 · GITHUB SEO SPIDER WEB — DISCOVERY
+
+<img src="assets/brand/six-hub-gallery/05-github-seo-spider-web.svg" alt="GitHub SEO Spider Web — Discovery identity" width="100%" />
+[Open Spider Web](https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-)
+
+### 06 · THE RULES — CONSTITUTION
+
+<img src="assets/brand/six-hub-gallery/06-therules.svg" alt="TheRules — Constitution identity" width="100%" />
+[Open TheRules](https://github.com/TRTT-VOYAGE/TheRules)
+
+</div>
+
+> **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**  
+> **TRUTH BEFORE HYPE · EVIDENCE BEFORE CLAIMS · OWNER MERGES.**
 
 ## Copyright — 2027
 
