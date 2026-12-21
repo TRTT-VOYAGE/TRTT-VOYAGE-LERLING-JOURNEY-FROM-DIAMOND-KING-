@@ -99,6 +99,8 @@ Share only information that is safe and appropriate for a public audience. Attri
 
 **Completion evidence:** a reviewable project note with links to the artefact and its sources.
 
+For a consistent, source-backed record of each experiment, use the [Reusable Learning Evidence Record](templates/LEARNING-EVIDENCE-RECORD.md).
+
 ## Reusable project record
 
 Copy this template for each new project:
