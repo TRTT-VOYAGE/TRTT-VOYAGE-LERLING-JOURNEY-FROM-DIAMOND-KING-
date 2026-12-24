@@ -8,7 +8,7 @@ spider_web:
   control_plane: "https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-DISCOVERY"
   fleet_registry_pr: 603
   discovery_status: "REPOSITORY_SEARCH_VERIFIED"
-  node_manifest_status: "PROPOSED_IN_THIS_PULL_REQUEST"
+  node_manifest_status: "MERGED_IN_DEFAULT_BRANCH"
   technical_edge_status: "NOT_RUNTIME_TESTED"
 repository_purpose: "TRTT Voyage learning-journey repository documenting the Owner's learning and development path."
 operating_contract:
@@ -20,5 +20,15 @@ operating_contract:
   preserve_repository_ownership_and_release_process: true
 validation:
   metadata_source: "repository README reviewed for this change"
-  workflow_status: "PENDING"
-  integration_status: "NOT_YET_MERGED_OR_RUNTIME_TESTED"
+  workflow_status: "NOT_RUN"
+  integration_status: "REGISTRY_MEMBERSHIP_MERGED; TECHNICAL_RUNTIME_NOT_TESTED"
+
+evidence:
+  registration_pr: 55
+  registration_pr_url: "https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-/pull/55"
+  registration_head_sha: "cc06eb3a2390eb4b8ee5c6f47030a7ab71f26b26"
+  registration_merge_commit_sha: "5add07ed5435bab63705f89d4cbb7b4510e601a8"
+  registration_merged_at: "2026-12-23T12:54:08Z"
+  github_merged_metadata_readback: "PASS"
+  exact_head_workflow_runs: "NONE_RETURNED; WORKFLOW_STATUS_NOT_RUN"
+  technical_api_or_runtime_link: "NOT_TESTED"
