@@ -8,6 +8,9 @@ on:
       - ".github/CODEOWNERS"
       - ".github/dependabot.yml"
       - ".github/workflows/security-policy-validation.yml"
+      - "JOURNAL-RULES.md"
+      - "PRIVACY-AND-SECURITY.md"
+      - "tests/test_journal_privacy_contract.py"
   push:
     branches: [main]
   workflow_dispatch:
@@ -61,6 +64,9 @@ jobs:
           end
           puts "PASS: Dependabot YAML, update targets, directories and policies are valid."
           RUBY
+
+      - name: Validate public journal privacy contract
+        run: python -m unittest discover -s tests -p "test_journal_privacy_contract.py"
 
       - name: Validate pull-request patch whitespace
         if: github.event_name == 'pull_request'
